@@ -6,8 +6,6 @@
 **Lesson 1~6**까지만 보안 챕터로 구성하고,
 **JWT 실습은 별도 섹션**으로 분리했습니다.
 
----
-
 # 🔐 Lesson 1. Same-Origin Policy(SOP) & CORS 기본
 
 ### ✔ Same-Origin Policy
