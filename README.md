@@ -1,10 +1,10 @@
 # 📘 LG U+ 유레카 부트캠프 – Web Security 정리
-## 📂 개요
+**📂 개요:**
 11/28 ~ 12/3 진행한 **웹 시큐리티(Web Security)** 수업 요약입니다.
 **Lesson 1~6**까지만 보안 챕터로 구성하고,
-**JWT 실습은 별도 섹션**으로 분리했습니다.
+**JWT 실습은 별도**로 분리했습니다.
 
-# 🔐 Lesson 1. Same-Origin Policy(SOP) & CORS 기본
+## 🔐 Lesson 1. Same-Origin Policy(SOP) & CORS 기본
 ### ✔ Same-Origin Policy
 브라우저는 **도메인/포트/프로토콜이 동일한 경우만** 리소스 공유 허용
 → 웹 보안을 위한 기본 규칙
@@ -22,7 +22,7 @@
 | `Access-Control-Allow-Credentials` | 쿠키/인증 정보 허용 여부 |
 
 
-# 🔐 Lesson 2. Preflight Request
+## 🔐 Lesson 2. Preflight Request
 ### ✔ Preflight란?
 브라우저가 실제 요청을 보내기 전에 **OPTIONS 요청으로 먼저 확인**하는 과정
 
@@ -32,7 +32,7 @@
 * JSON 등 특정 Content-Type 사용 시
 
 
-# 🔐 Lesson 3. 쿠키 기반 인증
+## 🔐 Lesson 3. 쿠키 기반 인증
 ### ✔ 특징
 * 브라우저가 자동으로 쿠키 포함
 * `SameSite`, `Secure`, `HttpOnly` 속성 설정 중요
@@ -46,7 +46,7 @@
 | `SameSite` | Lax/Strict/None 설정 |
 
 
-# 🔐 Lesson 4. CSRF 공격
+## 🔐 Lesson 4. CSRF 공격
 ### ✔ 정의
 사용자의 **쿠키 인증을 악용**한 공격
 타 웹사이트에서 자동 요청을 보내 피해 발생
@@ -57,7 +57,7 @@
 * Referer/Origin 체크
 
 
-# 🔐 Lesson 5. XSS(Cross-Site Scripting)
+## 🔐 Lesson 5. XSS(Cross-Site Scripting)
 ### ✔ 정의
 사용자 입력을 신뢰하여 **악성 스크립트가 실행되는 공격**
 
@@ -67,7 +67,7 @@
 * React 사용 시 자동 escape
 
 
-# 🔐 Lesson 6. React 보안 실습
+## 🔐 Lesson 6. React 보안 실습
 ### ✔ 다룬 내용
 * CORS 설정 예시
 * Proxy 설정
